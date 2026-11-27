@@ -1,0 +1,13 @@
+langchain
+langchain-community
+langchain-core
+langchain-text-splitters
+langchain-openai
+langchain-chroma
+chromadb
+ragas
+scikit-learn
+pandas
+nltk
+python-dotenv
+jupyter
